@@ -147,6 +147,15 @@ function story(project) {
   const question = `<h2>${esc(project.question)}</h2>`;
   const text = `<p class="prose">${esc(project.story)}</p>`;
   const more = project.more ? `<p class="prose">${esc(project.more)}</p>` : '';
+  const findings = project.findings
+    ? `<div class="split start">${project.findings.map((f) => `
+        <article class="finding">
+          <p class="status">${esc(f.status)}</p>
+          <h3>${esc(f.title)}</h3>
+          <p class="prose">${esc(f.text)}</p>
+          ${f.link ? `<p class="source">${link(f.link)}</p>` : ''}
+        </article>`).join('')}</div>`
+    : '';
   const ask = project.ask ? `<p class="ask"><a href="${esc(mailto(project.ask.subject))}">${esc(project.ask.text)}</a></p>` : '';
   const facts = `<div class="facts"><span>${esc((project.tags ?? []).join(', '))}</span>${(project.links ?? []).map(link).join('')}</div>`;
 
@@ -154,11 +163,13 @@ function story(project) {
     ? `<div class="wrap stack">
         <div class="split end">${question}${text}</div>
         ${visual}
+        ${findings}
         ${more ? `<div class="split start">${more}<div>${ask}${facts}</div></div>` : `<div class="foot">${ask}${facts}</div>`}
       </div>`
     : `<div class="wrap split${project.visual === 'gates' ? ' start' : ''}">
         <div class="column">${question}${text}${more}${ask}${facts}</div>
         ${visual}
+        ${findings}
       </div>`;
   return `<section class="band ${esc(project.tone ?? 'white')}" id="${esc(project.id)}">${body}</section>`;
 }

@@ -28,6 +28,7 @@ Edit `data/projects.json` and reload. Projects appear in file order.
 | `placement` | `featured` gets a full story and a place in "If you only have a minute". `small` gets one line near the end. |
 | `title`, `summary` | The one-minute version |
 | `question`, `story`, `more` | The full story (featured only; `more` is optional) |
+| `findings` | Optional results shown side by side, each with a `status`, `title`, `text` and `link` |
 | `ask` | The "Ask me" link: its `text`, and the `subject` of the email it opens |
 | `tags`, `links` | Tools used, and a list of `{ "label", "url" }` |
 | `visual` | Optional. The drawing beside the story: `clock`, `gateways`, `gates` or `dreams`. To add one, add a function to `VISUALS` in `app.js`. |

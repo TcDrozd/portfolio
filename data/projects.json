@@ -57,19 +57,29 @@
     "id": "honcho",
     "placement": "featured",
     "title": "My fix for Honcho",
-    "summary": "I run this open-source agent memory at home, found a bug, and got the fix merged.",
+    "summary": "I built a dashboard to watch my agents’ memory. It turned up two bugs: I reported one and fixed the other.",
     "question": "Why did my AI have the same dream three times?",
-    "story": "Honcho is open-source memory for AI agents. It tidies what it remembers in background jobs called dreams. On my hardware a dream outlasts a five-minute timeout, so other workers assumed it had died and started it again.",
-    "more": "I reported the cause upstream. Then the pile-up showed me a better bug. Small models were copying a display label into record IDs, so all 16 failed deletes in one day had the same three stray characters. In other places the bad ID was saved without a word. I wrote the fix for those, and it was merged into Honcho in June 2026.",
+    "story": "Honcho is open-source memory for AI agents. It tidies what it remembers in background jobs called dreams, and I couldn’t easily see what they were doing. So I built honcho-observer, a read-only dashboard over all of it. It turned up two separate bugs.",
+    "findings": [
+      {
+        "status": "Reported, still open",
+        "title": "The dream that ran three times",
+        "text": "On my hardware a dream outlasts a five-minute timeout, so other workers assumed it had died and started it again. I traced the cause and reported it upstream.",
+        "link": { "label": "The bug report", "url": "https://github.com/plastic-labs/honcho/issues/794" }
+      },
+      {
+        "status": "Fixed and merged",
+        "title": "The IDs that were slightly wrong",
+        "text": "Small models were copying a display label into record IDs. It was in all 16 failed deletes in one day, and in other places the bad ID was saved without a word. I wrote the fix for those silent cases, and it was merged into Honcho in June 2026.",
+        "link": { "label": "The merged fix", "url": "https://github.com/plastic-labs/honcho/pull/795" }
+      }
+    ],
     "ask": {
       "text": "Ask me how three stray characters gave it away",
       "subject": "The three stray characters"
     },
     "tags": ["Python", "Ollama", "Postgres", "Docker"],
-    "links": [
-      { "label": "The merged fix", "url": "https://github.com/plastic-labs/honcho/pull/795" },
-      { "label": "The bug report", "url": "https://github.com/plastic-labs/honcho/issues/794" }
-    ],
+    "links": [],
     "visual": "dreams",
     "layout": "stack",
     "tone": "peach"
