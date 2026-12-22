@@ -35,6 +35,10 @@ Edit `data/projects.json` and reload. Projects appear in file order.
 | `layout` | `split` puts the visual beside the text, `stack` puts it below |
 | `tone` | Background: `peach`, `deep`, `white` or `night` |
 
+## Change the styles or scripts
+
+The live server tells browsers to keep `styles.css` and `app.js` for a week. When you change either one, change the `?v=` date on its link in `index.html` so visitors get the new file with the new page.
+
 ## Update the resume
 
 Replace `public/resume.pdf`, keeping the same name. The two Resume links in `index.html` point to it.
