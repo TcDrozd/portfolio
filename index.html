@@ -1,352 +1,138 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Trevor Drozd — Backend & Automation Engineer</title>
-  <meta name="description" content="Backend & Automation Engineer — Python • FastAPI • Docker/CI • Ops‑savvy" />
-  
-  <!-- Open Graph meta tags for social sharing -->
-  <meta property="og:title" content="Trevor Drozd — Backend & Automation Engineer" />
-  <meta property="og:description" content="Proof‑of‑work projects: FastAPI, webhooks, Redis queues, CI, observability." />
-  <meta property="og:type" content="website" />
-  
-  <link rel="icon" href="/public/favicon.ico" />
-  
-  <!-- Styles & Fonts -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
-  <style>
-    body { font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif; }
-  </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Trevor Drozd, backend and automation engineer</title>
+  <meta name="description" content="I build things that keep working when nobody’s watching: self-hosted services, and AI agents that stay inside the limits I set.">
+  <meta name="theme-color" content="#0e3a46">
+  <meta property="og:title" content="Trevor Drozd, backend and automation engineer">
+  <meta property="og:description" content="I build things that keep working when nobody’s watching.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="public/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="public/fonts/schibsted-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
 </head>
-<body class="bg-neutral-950 text-neutral-100">
-  <!-- Navigation -->
-  <header class="sticky top-0 z-10 backdrop-blur bg-neutral-950/60 border-b border-neutral-800">
-    <div class="mx-auto max-w-5xl px-4 py-3 flex items-center justify-between">
-      <a href="#" class="font-semibold tracking-tight">Trevor Drozd</a>
-      <nav class="flex gap-4 text-neutral-300 text-sm">
-        <a class="hover:text-white" href="#work">Work</a>
-        <a class="hover:text-white" href="#writing">Writing</a>
-        <a class="hover:text-white" href="#contact">Contact</a>
-      </nav>
+<body id="top">
+  <!-- Resume links are hidden until public/resume.pdf exists. Add the file, then delete "hidden" from the two links marked data-resume. -->
+  <nav class="bar" aria-label="Main">
+    <div class="wrap">
+      <a class="me" href="#top"><strong>Trevor Drozd</strong><span>Backend and automation engineer</span></a>
+      <a class="plain" href="public/resume.pdf" data-resume hidden>Resume</a>
+      <a class="email" href="mailto:trcharlesd@gmail.com?subject=Your%20portfolio">Email me</a>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="intro">
+      <div class="wrap">
+        <h1>I build things that keep working when nobody’s watching.</h1>
+        <p>I’m Trevor, a backend and automation engineer. I make self-hosted services, and AI agents that stay inside the limits I set, then run them at home, where I have to live with the results.</p>
+        <div class="contacts">
+          <a class="address" href="mailto:trcharlesd@gmail.com?subject=Your%20portfolio">trcharlesd@gmail.com</a>
+          <a href="https://github.com/TcDrozd">GitHub</a>
+          <a href="https://www.linkedin.com/in/trevor-drozd/">LinkedIn</a>
+        </div>
+      </div>
+    </div>
+    <div class="scene">
+      <svg viewBox="0 98 1200 372" role="img" aria-label="Two houses at dusk. A photo frame in each window shows the same picture, and a cable runs between the houses.">
+      <defs>
+      <linearGradient id="wall1" x1="0" x2="1"><stop offset="0" stop-color="#2f6470"/><stop offset="1" stop-color="#245260"/></linearGradient>
+      <linearGradient id="wall2" x1="0" x2="1"><stop offset="0" stop-color="#a65a43"/><stop offset="1" stop-color="#8a4635"/></linearGradient>
+      <symbol id="p0" viewBox="0 0 120 80"><rect width="120" height="80" fill="#9fd3e0"/><circle cx="92" cy="18" r="9" fill="#fff3c9"/><path d="M0 50 L30 18 L52 44 L72 26 L120 56 V80 H0Z" fill="#4c7f93"/><path d="M30 18 L40 30 L32 33 L24 29Z" fill="#fff"/><rect y="54" width="120" height="26" fill="#2b6a86"/><path d="M14 62h34M58 69h40" stroke="#bfe6ee" stroke-width="2"/></symbol>
+      <symbol id="p1" viewBox="0 0 120 80"><rect width="120" height="80" fill="#6db6d6"/><path d="M60 80V44" stroke="#3b7a3a" stroke-width="5"/><path d="M60 68q-22 -2 -26 -16q20 0 26 16M60 74q22 -2 26 -14q-20 0 -26 14" fill="#4b9447"/><g fill="#ffc52e"><ellipse cx="60" cy="13" rx="6" ry="13"/><ellipse cx="60" cy="49" rx="6" ry="13"/><ellipse cx="42" cy="31" rx="13" ry="6"/><ellipse cx="78" cy="31" rx="13" ry="6"/><ellipse cx="47" cy="18" rx="6" ry="13" transform="rotate(-45 47 18)"/><ellipse cx="73" cy="44" rx="6" ry="13" transform="rotate(-45 73 44)"/><ellipse cx="73" cy="18" rx="6" ry="13" transform="rotate(45 73 18)"/><ellipse cx="47" cy="44" rx="6" ry="13" transform="rotate(45 47 44)"/></g><circle cx="60" cy="31" r="12" fill="#6b3b1a"/></symbol>
+      <symbol id="p2" viewBox="0 0 120 80"><rect width="120" height="80" fill="#f3c9a5"/><rect y="56" width="120" height="24" fill="#7da35a"/><path d="M22 66 C18 40 38 32 62 33 C70 22 96 22 101 33 C106 42 102 50 90 51 C86 60 84 66 84 66Z" fill="#8a5a35"/><path d="M74 25q3 -7 8 -2l-2 5z" fill="#6d4427"/><circle cx="86" cy="33" r="2.4" fill="#22130a"/><path d="M98 38q4 1 3 5" stroke="#4b2c17" stroke-width="2.5" fill="none"/><path d="M32 62v10M44 64v8M70 64v8M80 62v10" stroke="#6d4427" stroke-width="6"/><circle cx="80" cy="18" r="6" fill="#f2643d"/></symbol>
+      <symbol id="p3" viewBox="0 0 120 80"><rect width="120" height="80" fill="#f4d9c8"/><rect y="60" width="120" height="20" fill="#b9705a"/><rect x="32" y="40" width="56" height="24" fill="#fff"/><path d="M32 40h56v8q-7 6 -14 0q-7 6 -14 0q-7 6 -14 0q-7 6 -14 0z" fill="#e4577a"/><path d="M44 40V26M60 40V24M76 40V26" stroke="#2b6a86" stroke-width="3"/><path d="M44 25q-4 -5 0 -10q4 5 0 10M60 23q-4 -5 0 -10q4 5 0 10M76 25q-4 -5 0 -10q4 5 0 10" fill="#ff9d2e"/></symbol>
+      </defs>
+      <path d="M-1800 300 H0 V470 H-1800Z M1200 226 H3000 V470 H1200Z" fill="#8aa9a3" opacity=".55"/><path d="M-1800 340 H1 V470 H-1800Z M1199 292 H3000 V470 H1199Z" fill="#2c6069"/>
+      <path d="M0 300 C160 220 300 270 460 250 C640 226 780 282 930 244 C1040 216 1130 240 1200 226 V470 H0Z" fill="#8aa9a3" opacity=".55"/>
+      <path d="M0 340 C180 280 330 330 560 310 C800 288 980 340 1200 292 V470 H0Z" fill="#2c6069"/>
+      <g><rect x="96" y="300" width="60" height="44" fill="#1c4a55"/><path d="M88 302l38 -28l38 28z" fill="#143b45"/><rect x="108" y="314" width="12" height="12" fill="#ffe3ae"/><rect x="1040" y="288" width="66" height="48" fill="#1c4a55"/><path d="M1030 290l43 -30l43 30z" fill="#143b45"/><rect x="1078" y="302" width="13" height="13" fill="#ffe3ae"/></g>
+      <g transform="translate(40 400) scale(1.05)"><rect x="-4" y="-30" width="8" height="34" fill="#071c22"/><path d="M0 -150 C34 -110 44 -60 36 -26 C20 -14 -20 -14 -36 -26 C-44 -60 -34 -110 0 -150Z" fill="#0b2e37"/><path d="M0 -150 C34 -110 44 -60 36 -26 C26 -18 12 -17 4 -17 C16 -60 14 -110 0 -150Z" fill="#08242c"/></g><g transform="translate(236 404) scale(1.3)"><rect x="-4" y="-30" width="8" height="34" fill="#071c22"/><path d="M0 -150 C34 -110 44 -60 36 -26 C20 -14 -20 -14 -36 -26 C-44 -60 -34 -110 0 -150Z" fill="#0b2e37"/><path d="M0 -150 C34 -110 44 -60 36 -26 C26 -18 12 -17 4 -17 C16 -60 14 -110 0 -150Z" fill="#08242c"/></g><g transform="translate(970 404) scale(1.25)"><rect x="-4" y="-30" width="8" height="34" fill="#071c22"/><path d="M0 -150 C34 -110 44 -60 36 -26 C20 -14 -20 -14 -36 -26 C-44 -60 -34 -110 0 -150Z" fill="#0b2e37"/><path d="M0 -150 C34 -110 44 -60 36 -26 C26 -18 12 -17 4 -17 C16 -60 14 -110 0 -150Z" fill="#08242c"/></g><g transform="translate(1160 400) scale(1.5)"><rect x="-4" y="-30" width="8" height="34" fill="#071c22"/><path d="M0 -150 C34 -110 44 -60 36 -26 C20 -14 -20 -14 -36 -26 C-44 -60 -34 -110 0 -150Z" fill="#0b2e37"/><path d="M0 -150 C34 -110 44 -60 36 -26 C26 -18 12 -17 4 -17 C16 -60 14 -110 0 -150Z" fill="#08242c"/></g>
+      <path d="M-1800 392 H3000 V480 H-1800Z" fill="#0a2329"/>
+      <g id="left-house" transform="translate(318 0)">
+      <rect x="196" y="112" width="26" height="60" fill="#0b2b35"/>
+      <path d="M-14 208 L130 104 L274 208 Z" fill="#123f4b"/><path d="M130 104 L274 208 L130 208 Z" fill="#000" opacity=".16"/>
+      <rect x="4" y="206" width="252" height="194" fill="url(#wall1)"/><rect x="4" y="206" width="252" height="12" fill="#000" opacity=".2"/>
+      <rect x="26" y="232" width="166" height="136" fill="#ffe3ae"/><rect x="26" y="344" width="166" height="24" fill="#e9b877"/>
+      <rect x="42" y="244" width="134" height="94" rx="3" fill="#33231c"/><rect x="49" y="251" width="120" height="80" fill="#0c1518"/>
+      <g class="screen"><use href="#p0" x="49" y="251" width="120" height="80" class="photo" data-photo="0"/><use href="#p1" x="49" y="251" width="120" height="80" class="photo" data-photo="1"/><use href="#p2" x="49" y="251" width="120" height="80" class="photo" data-photo="2"/><use href="#p3" x="49" y="251" width="120" height="80" class="photo" data-photo="3"/></g>
+      <rect x="206" y="292" width="38" height="108" fill="#0a232b"/><circle cx="237" cy="348" r="2.6" fill="#ffe3ae"/></g><g transform="translate(622 0)">
+      <rect x="196" y="112" width="26" height="60" fill="#0b2b35"/>
+      <path d="M-14 208 L130 104 L274 208 Z" fill="#4a2620"/><path d="M130 104 L274 208 L130 208 Z" fill="#000" opacity=".16"/>
+      <rect x="4" y="206" width="252" height="194" fill="url(#wall2)"/><rect x="4" y="206" width="252" height="12" fill="#000" opacity=".2"/>
+      <rect x="26" y="232" width="166" height="136" fill="#ffe3ae"/><rect x="26" y="344" width="166" height="24" fill="#e9b877"/>
+      <rect x="42" y="244" width="134" height="94" rx="3" fill="#33231c"/><rect x="49" y="251" width="120" height="80" fill="#0c1518"/>
+      <g><use href="#p0" x="49" y="251" width="120" height="80" class="photo" data-photo="0"/><use href="#p1" x="49" y="251" width="120" height="80" class="photo" data-photo="1"/><use href="#p2" x="49" y="251" width="120" height="80" class="photo" data-photo="2"/><use href="#p3" x="49" y="251" width="120" height="80" class="photo" data-photo="3"/></g>
+      <rect x="206" y="292" width="38" height="108" fill="#0a232b"/><circle cx="237" cy="348" r="2.6" fill="#ffe3ae"/></g>
+      <path d="M448 400 V436 H578" fill="none" stroke="#ffb596" stroke-width="6" stroke-linecap="round"/><path d="M752 400 V436 H622" fill="none" stroke="#ffb596" stroke-width="6" stroke-linecap="round"/>
+      <path d="M578 436 H622" stroke="#ffb596" stroke-width="6" class="wire"/>
+      <g class="break" stroke="#ffb596" stroke-width="4" stroke-linecap="round"><path d="M588 424l-5 -10M600 420v-11M612 424l5 -10M588 448l-5 10M600 452v11M612 448l5 10"/></g>
+      </svg>
     </div>
   </header>
 
-  <!-- Hero Section -->
-  <section class="mx-auto max-w-5xl px-4 py-16">
-    <div class="grid md:grid-cols-2 gap-8 items-center">
-      <div>
-        <h1 class="text-3xl md:text-5xl font-bold leading-tight">
-          Backend & Automation Engineer
-        </h1>
-        <div class="mt-4 text-neutral-300">
-          <p>Python • FastAPI • Docker/CI • Observability. I build small, production‑ready services with clean docs, tests, and demos.</p>
-          <h4 class="mt-2 font-semibold">I build internal tools that remove friction.</h4>
-        </div>
-        <div class="mt-6 flex flex-wrap gap-3">
-          <a href="https://github.com/tcdrozd" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-xl bg-white text-neutral-900 font-semibold">GitHub</a>
-          <a href="/public/resume.pdf" class="px-4 py-2 rounded-xl bg-neutral-800 border border-neutral-700">Resume</a>
-          <a href="#contact" class="px-4 py-2 rounded-xl bg-neutral-800 border border-neutral-700">Contact</a>
-        </div>
+  <section class="demo night" aria-label="Photo frame demo">
+    <div class="wrap">
+      <p id="status">My family’s photo frames work like these two. Each one reads the clock to decide which photo is due.</p>
+      <div class="buttons">
+        <button type="button" id="network">Cut the network</button>
+        <button type="button" id="restart">Restart the left frame</button>
       </div>
-      <div class="rounded-2xl border border-neutral-800 p-6 bg-gradient-to-br from-neutral-900 to-neutral-950">
-        <h2 class="text-lg font-semibold">Highlights</h2>
-        <ul class="mt-3 space-y-2 text-sm text-neutral-300 list-disc list-inside">
-          <li>Webhook receiver with idempotency + retries + structured logging</li>
-          <li>FastAPI service with background jobs (RQ/Celery) & Redis</li>
-          <li>GitHub Actions CI: tests, docker build, lint, smoke deploy</li>
+    </div>
+  </section>
+
+  <main>
+    <section class="minute white" aria-labelledby="minute">
+      <div class="wrap">
+        <h2 id="minute">If you only have a minute</h2>
+        <ul class="quarters" id="minute-list"></ul>
+        <noscript><p>The project stories need JavaScript. You can also find my work on <a href="https://github.com/TcDrozd">GitHub</a>.</p></noscript>
+        <p><strong>Mostly Python,</strong> with FastAPI, Flask, Docker, AWS, Ollama, MCP, Tailscale and Raspberry Pi.</p>
+      </div>
+    </section>
+
+    <!-- Filled from data/projects.json -->
+    <div id="stories"></div>
+
+    <section class="band night home" id="homelab">
+      <div class="wrap stack">
+        <div class="split end">
+          <h2>Most of it runs in my house.</h2>
+          <p class="prose">The homelab is where these ideas get tested, and where I find out which ones hold up once I stop looking.</p>
+        </div>
+        <ul class="quarters">
+          <li><h3>Local models</h3><p>A 14-billion-parameter model on one 12 GB graphics card does the agents’ background thinking.</p></li>
+          <li><h3>Agent memory</h3><p>honcho-observer is a read-only dashboard I built to see what those background jobs did, and what they changed.</p></li>
+          <li><h3>Home and cameras</h3><p>Home Assistant runs the house. Frigate handles camera detection on my own hardware.</p></li>
+          <li><h3>Something watching</h3><p>ops-monitor checks every service around the clock and records each time one goes down or comes back.</p></li>
         </ul>
+        <p class="ask"><a href="mailto:trcharlesd@gmail.com?subject=The%20agent%20who%20erased%20itself">Ask me about the agent who erased itself</a></p>
+      </div>
+    </section>
+
+    <section class="band white small" id="small" hidden>
+      <div class="wrap">
+        <h2>Smaller things, some of them silly</h2>
+        <ul id="small-list"></ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="band deep contact" id="contact">
+    <div class="wrap split end">
+      <h2>Ask me about any of it.</h2>
+      <div>
+        <a class="address" href="mailto:trcharlesd@gmail.com?subject=Your%20portfolio">trcharlesd@gmail.com</a>
+        <div class="contacts">
+          <a href="https://www.linkedin.com/in/trevor-drozd/">LinkedIn</a>
+          <a href="https://github.com/TcDrozd">GitHub</a>
+          <a href="public/resume.pdf" data-resume hidden>Resume</a>
+        </div>
       </div>
     </div>
-  </section>
-
-  <!-- Project Filters -->
-  <section class="mx-auto max-w-5xl px-4">
-    <div class="flex items-center justify-between gap-3">
-      <h2 class="text-sm font-semibold text-neutral-300">Filters</h2>
-      <button id="toggleTags"
-        class="sm:hidden px-3 py-1 rounded-xl border border-neutral-700 text-sm hover:bg-neutral-800"
-        aria-label="Toggle tag visibility">
-        Show tags
-      </button>
-    </div>
-
-    <div id="tagWrap" class="mt-3 sm:mt-0">
-      <div class="flex flex-wrap gap-2 sm:gap-2" id="tagBar" role="toolbar" aria-label="Project tags filter"></div>
-    </div>
-  </section>
-
-  <!-- Projects Grid -->
-  <section id="work" class="mx-auto max-w-5xl px-4 py-10">
-    <h2 class="text-2xl font-bold">Selected Work</h2>
-    <div id="projects" class="mt-6 grid sm:grid-cols-2 gap-6" role="list" aria-label="Project list"></div>
-  </section>
-
-  <!-- Writing Section -->
-  <section id="writing" class="mx-auto max-w-5xl px-4 py-10 border-t border-neutral-900">
-    <h2 class="text-2xl font-bold">Writing & Notes</h2>
-    <p class="mt-3 text-neutral-300">Short write‑ups, ADRs, and diagrams. (Wire this to Wiki.js or add markdown links.)</p>
-    <ul class="mt-4 space-y-2 text-neutral-300 text-sm" id="posts">
-      <!-- Content populated via JavaScript if needed -->
-    </ul>
-  </section>
-
-  <!-- Contact Section -->
-  <section id="contact" class="mx-auto max-w-5xl px-4 py-10 border-t border-neutral-900">
-    <h2 class="text-2xl font-bold">Contact</h2>
-    <p class="mt-3 text-neutral-300">
-      <a class="underline" href="mailto:trcharlesd@gmail.com">trcharlesd@gmail.com</a> ·
-      <a class="underline" href="https://www.linkedin.com/in/trevor-drozd/" target="_blank" rel="noopener noreferrer">LinkedIn</a> ·
-      <a class="underline" href="https://www.github.com/tcdrozd" target="_blank" rel="noopener noreferrer">GitHub</a>
-    </p>
-  </section>
-
-  <!-- Footer -->
-  <footer class="mx-auto max-w-5xl px-4 py-10 text-neutral-500 text-xs">
-    <p>© <span id="year"></span> Trevor Drozd</p>
   </footer>
-
-  <script>
-    // ==============================================
-    // PROJECTS DATA & FILTERING SYSTEM
-    // ==============================================
-    
-    // State management
-    const TAGS = new Set();
-    const selectedTags = new Set();
-    let tagsExpanded = false;
-
-    // Check if viewport is desktop (≥ 640px)
-    function isDesktop() {
-      return window.matchMedia('(min-width: 640px)').matches;
-    }
-
-    // Toggle tag visibility on mobile
-    function updateTagVisibility() {
-      const wrap = document.getElementById('tagWrap');
-      const btn = document.getElementById('toggleTags');
-      if (!wrap || !btn) return;
-
-      if (isDesktop()) {
-        wrap.style.display = '';
-        btn.style.display = 'none';
-        return;
-      }
-
-      btn.style.display = '';
-      wrap.style.display = tagsExpanded ? '' : 'none';
-      btn.textContent = tagsExpanded ? 'Hide tags' : 'Show tags';
-    }
-
-    // Event listener for mobile tag toggle button
-    document.getElementById('toggleTags')?.addEventListener('click', () => {
-      tagsExpanded = !tagsExpanded;
-      updateTagVisibility();
-    });
-
-    // Update tag visibility on window resize
-    window.addEventListener('resize', updateTagVisibility);
-
-    /**
-     * Normalize project data from JSON
-     * Supports both legacy (tech/highlights) and current (tags/notes) schemas
-     */
-    function normalizeProject(project) {
-      const tags = Array.isArray(project.tags) 
-        ? project.tags 
-        : (Array.isArray(project.tech) ? project.tech : []);
-      
-      const notes = Array.isArray(project.notes) 
-        ? project.notes 
-        : (Array.isArray(project.highlights) ? project.highlights : []);
-      
-      const links = (project.links && typeof project.links === 'object') 
-        ? project.links 
-        : {};
-      
-      const summary = (project.summary ?? project.description ?? '').toString();
-      
-      return { 
-        ...project, 
-        tags, 
-        notes, 
-        links, 
-        summary 
-      };
-    }
-
-    /**
-     * Fetch projects from JSON file
-     */
-    async function fetchProjects() {
-      try {
-        const res = await fetch('/data/projects.json', { cache: 'no-store' });
-        if (!res.ok) {
-          throw new Error(`Failed to fetch projects (HTTP ${res.status})`);
-        }
-        const raw = await res.json();
-        
-        if (!Array.isArray(raw)) {
-          throw new Error('projects.json must be a JSON array');
-        }
-        
-        return raw.map(normalizeProject);
-      } catch (error) {
-        console.error('Error loading projects:', error);
-        throw error;
-      }
-    }
-
-    /**
-     * Render the tag filter bar
-     */
-    function renderTagBar(projects) {
-      // Clear and rebuild tag set
-      TAGS.clear();
-      projects.forEach(project => {
-        project.tags.forEach(tag => TAGS.add(tag));
-      });
-
-      const tagBar = document.getElementById('tagBar');
-      if (!tagBar) return;
-
-      tagBar.innerHTML = '';
-
-      // Create tag buttons
-      Array.from(TAGS).sort().forEach(tag => {
-        const button = document.createElement('button');
-        const isActive = selectedTags.has(tag);
-        
-        button.className = isActive
-          ? 'px-3 py-1 rounded-full border border-neutral-600 bg-neutral-800 text-sm'
-          : 'px-3 py-1 rounded-full border border-neutral-700 text-sm hover:bg-neutral-800';
-        
-        button.textContent = tag;
-        button.setAttribute('aria-pressed', isActive);
-        
-        button.addEventListener('click', () => {
-          if (selectedTags.has(tag)) {
-            selectedTags.delete(tag);
-          } else {
-            selectedTags.add(tag);
-          }
-          loadAndRender();
-        });
-        
-        tagBar.appendChild(button);
-      });
-
-      updateTagVisibility();
-    }
-
-    /**
-     * Render projects grid
-     */
-    function renderProjects(projects) {
-      const grid = document.getElementById('projects');
-      if (!grid) return;
-
-      // Filter projects by selected tags
-      const activeProjects = selectedTags.size
-        ? projects.filter(project => 
-            project.tags.some(tag => selectedTags.has(tag)))
-        : projects;
-
-      // Handle empty state
-      if (activeProjects.length === 0) {
-        grid.innerHTML = `
-          <div class="col-span-2 text-center py-8 text-neutral-400">
-            No projects match the selected filters.
-          </div>
-        `;
-        return;
-      }
-
-      // Generate project cards
-      grid.innerHTML = activeProjects.map(project => `
-        <article class="rounded-2xl border border-neutral-800 p-5 bg-neutral-900/40">
-          <h3 class="text-lg font-semibold">${project.title || 'Untitled Project'}</h3>
-          <p class="mt-2 text-sm text-neutral-300">${project.summary}</p>
-
-          ${project.tags.length ? `
-            <div class="mt-3 flex flex-wrap gap-2">
-              ${project.tags.map(tag => `
-                <span class="text-xs px-2 py-1 rounded-full bg-neutral-800 border border-neutral-700">
-                  ${tag}
-                </span>
-              `).join('')}
-            </div>
-          ` : ''}
-
-          <div class="mt-4 flex flex-wrap gap-3 text-sm">
-            ${project.links.repo ? `
-              <a class="underline" target="_blank" rel="noopener noreferrer" href="${project.links.repo}">
-                Repo
-              </a>
-            ` : ''}
-            ${project.links.demo ? `
-              <a class="underline" target="_blank" rel="noopener noreferrer" href="${project.links.demo}">
-                Demo
-              </a>
-            ` : ''}
-            ${project.links.loom ? `
-              <a class="underline" target="_blank" rel="noopener noreferrer" href="${project.links.loom}">
-                Loom
-              </a>
-            ` : ''}
-          </div>
-
-          ${project.impact ? `
-            <p class="mt-3 text-xs text-neutral-400">
-              <strong>Impact:</strong> ${project.impact}
-            </p>
-          ` : ''}
-
-          ${project.notes.length ? `
-            <ul class="mt-3 text-xs text-neutral-400 list-disc list-inside">
-              ${project.notes.map(note => `<li>${note}</li>`).join('')}
-            </ul>
-          ` : ''}
-        </article>
-      `).join('');
-    }
-
-    /**
-     * Main function to load data and render UI
-     */
-    async function loadAndRender() {
-      const grid = document.getElementById('projects');
-      
-      try {
-        const projects = await fetchProjects();
-        renderTagBar(projects);
-        renderProjects(projects);
-      } catch (error) {
-        console.error('Failed to load projects:', error);
-        if (grid) {
-          grid.innerHTML = `
-            <div class="col-span-2 text-center py-8 text-red-300">
-              Failed to load projects. Please check the console for details.
-            </div>
-          `;
-        }
-      }
-    }
-
-    // Initialize
-    document.addEventListener('DOMContentLoaded', () => {
-      // Set current year in footer
-      const yearElement = document.getElementById('year');
-      if (yearElement) {
-        yearElement.textContent = new Date().getFullYear();
-      }
-      
-      // Load and render projects
-      loadAndRender();
-    });
-  </script>
 </body>
 </html>
