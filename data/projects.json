@@ -27,7 +27,7 @@
       "text": "Ask me how I’d shut out one leaked key and leave the rest alone",
       "subject": "Shutting out one leaked key"
     },
-    "tags": ["Python", "FastAPI", "MCP", "Tailscale", "Docker"],
+    "tags": ["Python", "Flask", "MCP", "Tailscale", "Docker"],
     "links": [
       { "label": "edge-mcp", "url": "https://github.com/TcDrozd/edge-mcp" },
       { "label": "webhook-router", "url": "https://github.com/TcDrozd/webhook-router" }
@@ -70,7 +70,7 @@
       {
         "status": "Fixed and merged",
         "title": "The IDs that were slightly wrong",
-        "text": "Small models were copying a display label into record IDs. It was in all 16 failed deletes in one day, and in other places the bad ID was saved without a word. I wrote the fix for those silent cases, and it was merged into Honcho in June 2026.",
+        "text": "Small models were copying a display label into record IDs. That label was in all 16 failed deletes in one day, and in other places the bad ID was saved without a word. I wrote the fix for those silent cases, and it was merged into Honcho in June 2026.",
         "link": { "label": "The merged fix", "url": "https://github.com/plastic-labs/honcho/pull/795" }
       }
     ],
