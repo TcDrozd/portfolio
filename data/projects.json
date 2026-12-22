@@ -1,240 +1,124 @@
 [
   {
-    "title": "Webhook Router & Edge Ingress Service",
-    "description": "Lightweight webhook ingress and routing service with token-based authentication, file-backed secret management, rate limiting, and containerized deployment. Designed for reliability, easy key rotation, and internal service isolation.",
-    "notes": [
-      "Edge ingress service authenticates requests via per-client tokens",
-      "Secrets loaded from a file-backed key store (bind-mounted into container)",
-      "Key ownership mapping enables fast revoke/rotate without code changes",
-      "Clear separation between edge ingress and internal router service",
-      "Dockerized services with profile-based startup for local vs production use"
-    ],
-    "tags": [
-      "Python",
-      "FastAPI",
-      "Webhooks",
-      "Authentication",
-      "Docker",
-      "Homelab",
-      "Infrastructure"
-    ],
-    "impact": "Enabled secure, centralized ingestion of internal webhooks across multiple self-hosted services, with fast key rotation and zero-downtime config changes.",
-    "links": {
-      "repo": "https://github.com/tcdrozd/webhook-router",
-      "demo": "",
-      "loom": ""
-    }
+    "id": "frame",
+    "placement": "featured",
+    "title": "Photo frames that stay in step",
+    "summary": "They hang in different houses, show the same picture, and play on through an outage.",
+    "question": "How do photo frames in different houses show the same photo at the same time?",
+    "story": "Nobody tells them to. Each frame works out which photo is due from the clock, so one that has just rebooted lands on the right picture. The photos are saved on the frame, so losing the internet doesn’t stop the show.",
+    "ask": {
+      "text": "Ask me about the month one was offline and I never noticed",
+      "subject": "The frame that was offline for a month"
+    },
+    "tags": ["Python", "AWS", "Raspberry Pi", "Android tablets"],
+    "links": [{ "label": "frame on GitHub", "url": "https://github.com/TcDrozd/frame" }],
+    "visual": "clock",
+    "layout": "split",
+    "tone": "peach"
   },
   {
-    "title": "Shared Photo Frame Platform",
-    "description": "A self-hosted, end-to-end photo frame ecosystem designed for non-technical users to safely upload photos while maintaining a resilient, offline-first display client. Built to run unattended on low-power hardware, with cloud-backed manifests, strict access control, and automated synchronization.",
-    "notes": [
-      "Offline-first frame client (Raspberry Pi & Android tablet support) that continues operating without network access",
-      "Cloud-backed manifest-driven architecture decoupling content selection from display logic",
-      "Automated publisher pipeline generating deterministic manifests from S3 object state",
-      "Secure, minimal-permission upload workflows using presigned URLs and scoped IAM policies",
-      "Multiple ingestion paths: web upload UI, HTTP drop endpoints, Samba/photo-drop workflows",
-      "Systemd-managed services for frame runtime, sync jobs, and watchdog reliability",
-      "Clear separation of concerns: publisher, viewer, sync tooling, and client UI",
-      "Designed explicitly for long-term unattended operation in real-world home deployments"
+    "id": "gateways",
+    "placement": "featured",
+    "title": "A guarded way into my home",
+    "summary": "Outside services can send events in. Claude can look, but not touch.",
+    "question": "How do you let an AI see into your home without letting it touch anything?",
+    "story": "Two small gateways on a cloud server stand between my home network and the internet. One takes in events. The other lets Claude ask how things are at home, and read the answer.",
+    "ask": {
+      "text": "Ask me how I’d shut out one leaked key and leave the rest alone",
+      "subject": "Shutting out one leaked key"
+    },
+    "tags": ["Python", "FastAPI", "MCP", "Tailscale", "Docker"],
+    "links": [
+      { "label": "edge-mcp", "url": "https://github.com/TcDrozd/edge-mcp" },
+      { "label": "webhook-router", "url": "https://github.com/TcDrozd/webhook-router" }
     ],
-    "tags": [
-      "Python",
-      "Flask",
-      "AWS S3",
-      "Raspberry Pi",
-      "Systemd",
-      "Linux",
-      "JavaScript (static client)",
-      "Nginx",
-      "IAM / Presigned URLs"
-    ],
-    "impact": "Deployed in a real family environment with non-tagsnical users; operates unattended for weeks at a time without intervention.",
-    "links": {
-      "repo": "https://github.com/tcdrozd/shared-photo-frame",
-      "demo": "",
-      "loom": ""
-    }
+    "visual": "gateways",
+    "layout": "stack",
+    "tone": "deep"
   },
   {
-    "title": "Wiki-Manager API for Wiki.js",
-    "description": "FastAPI service that creates/updates Wiki.js pages via API with robust path handling and markdown sanitation.",
-    "notes": [
-      "Tested edge cases: special chars, deep paths, empty fields",
-      "Token-based auth; retries + idempotent upsert by path",
-      "JSON schemas for inputs; markdown normalization",
-      "TODO add example payload / screenshot"
-    ],
-    "tags": [
-      "FastAPI",
-      "Wiki.js",
-      "API Integration",
-      "Auth",
-      "Validation",
-      "CI"
-    ],
-    "impact": "Cut documentation time drastically; consistent pages with automatic sectioning and breadcrumbs.",
-    "links": {
-      "repo": "https://github.com/tcdrozd/wiki-manager",
-      "demo": "",
-      "loom": ""
-    }
+    "id": "email",
+    "placement": "featured",
+    "title": "Email triage that knows when to stop",
+    "summary": "A local model gives its opinion. Fixed rules decide what happens.",
+    "question": "What should an AI do with your email when it isn’t sure?",
+    "story": "Nothing. A model on my own hardware reads the unread mail and gives its opinion. Then plain, fixed rules decide whether a message may be marked read. One “no” anywhere and it stays unread for me.",
+    "ask": {
+      "text": "Ask me why I don’t trust the model’s confidence score",
+      "subject": "Why you don’t trust the confidence score"
+    },
+    "tags": ["Python", "Flask", "Ollama", "SQLite"],
+    "links": [],
+    "visual": "gates",
+    "layout": "split",
+    "tone": "white"
   },
   {
-    "title": "Frigate NVR on GPU VM + Coral TPU",
-    "description": "Dockerized Frigate on GPU VM with Coral USB TPU, 8 RTSP streams, object zones, and HA integration.",
-    "notes": [
-      "Detector tuning (TPU) + zones per camera",
-      "Bind-mount storage; retention/cleanup policies",
-      "Health checks and alerts wired to ntfy",
-      "Docs: setup, troubleshooting, TPU/kernel notes",
-      "TODO add diagram cameras >> Nightowl >> rtsp >> Frigate >> Storage >> HA Integration >> Alert"
+    "id": "honcho",
+    "placement": "featured",
+    "title": "My fix for Honcho",
+    "summary": "I built a dashboard to watch my agents’ memory. It turned up two bugs: I reported one and fixed the other.",
+    "question": "Why did my AI have the same dream three times?",
+    "story": "Honcho is open-source memory for AI agents. It tidies what it remembers in background jobs called dreams, and I couldn’t easily see what they were doing. So I built honcho-observer, a read-only dashboard over all of it. It turned up two separate bugs.",
+    "findings": [
+      {
+        "status": "Reported, still open",
+        "title": "The dream that ran three times",
+        "text": "On my hardware a dream outlasts a five-minute timeout, so other workers assumed it had died and started it again. I traced the cause and reported it upstream.",
+        "link": { "label": "The bug report", "url": "https://github.com/plastic-labs/honcho/issues/794" }
+      },
+      {
+        "status": "Fixed and merged",
+        "title": "The IDs that were slightly wrong",
+        "text": "Small models were copying a display label into record IDs. It was in all 16 failed deletes in one day, and in other places the bad ID was saved without a word. I wrote the fix for those silent cases, and it was merged into Honcho in June 2026.",
+        "link": { "label": "The merged fix", "url": "https://github.com/plastic-labs/honcho/pull/795" }
+      }
     ],
-    "tags": ["Docker", "Frigate", "TPU", "Home Assistant", "NVR", "DevOps"],
-    "impact": "Stable 8-camera ingestion; recordings offloaded to HDD; Low-latency detections suitable for live automations (measured informally in HA events).",
-    "links": {
-      "repo": "",
-      "demo": "",
-      "loom": ""
-    }
+    "ask": {
+      "text": "Ask me how three stray characters gave it away",
+      "subject": "The three stray characters"
+    },
+    "tags": ["Python", "Ollama", "Postgres", "Docker"],
+    "links": [],
+    "visual": "dreams",
+    "layout": "stack",
+    "tone": "peach"
   },
   {
-    "title": "Proxmox System Dashboard API",
-    "description": "Flask service that pulls Proxmox metrics (nodes/VMs/LXCs) and exposes an API for a custom dark UI with an ntfy heartbeat footer.",
-    "notes": [
-      "Token auth to Proxmox; robust error handling",
-      "Heartbeat feed renders last 7 events (ntfy)",
-      "Git-based deploy to home server",
-      "TODO screenshot | add endpoints"
-    ],
-    "tags": ["Flask", "Proxmox API", "Observability", "ntfy", "GitOps"],
-    "impact": "Replaced per-host polling with unified API; faster incident triage and fewer blind spots.",
-    "links": {
-      "repo": "https://github.com/tcdrozd/proxmox-dashboard",
-      "demo": "",
-      "loom": ""
-    }
-  },
-  {
-    "title": "iOS Shortcut Automation Suite (Privacy-First Capture + Self-Hosted AI Integrations)",
-    "description": "A suite of Apple Shortcuts that standardizes quick capture (clipboard/share sheet/voice), enforces clean data handoffs, and produces consistent structured outputs for work and personal workflows. Core flows use Apple Shortcuts’ on-device model; advanced flows optionally call self-hosted LLM endpoints (Ollama/Open WebUI) over Tailscale.",
-    "notes": [
-      "Brain Dump: clipboard-first (or prompt if empty) + on-device model to turn messy thoughts into priorities, next actions, questions, and a short plan in the user’s tone",
-      "Reusable 'safe dictionary' pattern to prevent broken handoffs between shortcuts and preserve required fields/defaults",
-      "Share-sheet entry points for quick capture from apps; consistent formatting for notes/Reminders/logs",
-      "Optional AI integrations: Shortcuts that POST to Ollama/Open WebUI endpoints via webhook/router over Tailscale (no third-party SaaS required)",
-      "Built with edge cases in mind: empty inputs, missing fields, retries/timeouts for network calls, and deterministic templates for repeatable outputs"
-    ],
-    "tags": [
-      "Apple Shortcuts",
-      "iOS Automation",
-      "Productivity",
-      "Privacy",
-      "Ollama",
-      "Open WebUI",
-      "Tailscale",
-      "Workflow Design"
-    ],
-    "impact": "Reduced time spent on repetitive admin and note-processing by turning unstructured inputs into predictable, reusable formats; privacy-first defaults keep sensitive content on-device with opt-in, controlled self-hosted processing for richer outputs.",
-    "links": {
-      "repo": "",
-      "demo": "",
-      "loom": ""
-    }
-  },
-  {
-    "title": "Wiki.js MCP Server for Open WebUI",
-    "description": "Custom MCP server (Python) to create/search Wiki.js pages directly from Open WebUI, enabling hands-on docs automation.",
-    "notes": [
-      "mcpo wrapper; structured commands (create/find/update)",
-      "Auth + namespace routing",
-      "Unit tests for page ops; error surface to UI",
-      "Docs: setup + sample flows"
-    ],
-    "tags": ["Python", "MCP", "Open WebUI", "Wiki.js", "APIs"],
-    "impact": "One-click page creation from the chat UI; reduced context switching and stale docs.",
-    "links": {
-      "repo": "https://github.com/TcDrozd/wikijs-mcp-server",
-      "demo": "",
-      "loom": ""
-    }
-  },
-  {
-    "title": "Heart Log – AI-Powered Love Language Classifier",
-    "description": "Flask-based web app with integrated API that classifies user-submitted relationship moments into love language categories using a local Ollama LLM.",
-    "notes": [
-      "Two Flask endpoints: main UI + categorization API",
-      "Prompt-engineered JSON output for consistent structure",
-      "Handles malformed responses gracefully with fallback parsing",
-      "Decoupled Ollama server over LAN for flexible deployment",
-      "Dockerized for portability; environment-driven configuration"
-    ],
-    "tags": [
-      "Python",
-      "Flask",
-      "APIs",
-      "Ollama",
-      "Prompt Engineering",
-      "Docker"
-    ],
-    "impact": "Automates categorization of personal relationship entries, enabling quick reflection on patterns over time without manual tagging.",
-    "links": {
-      "repo": "https://github.com/TcDrozd/heart-log",
-      "demo": "",
-      "loom": ""
-    }
-  },
-  {
+    "id": "capybara-party",
+    "placement": "small",
     "title": "Capybara Party",
-    "description": "A whimsical Flask web app serving daily capybara-themed art and zen-like quotes generated with local AI models. Built to be playful, self-sustaining, and low-maintenance while showcasing Python backend and automation skills.",
-    "notes": [
-      "Flask backend serving daily refreshed static content (images + quotes)",
-      "AI integration: Ollama models generate inspirational quotes, Stable Diffusion generates artwork",
-      "Automated daily update pipeline with cron and file rotation",
-      "Systemd service for process management and reliability",
-      "Nginx reverse proxy for clean domain routing with SSL",
-      "Lightweight, self-contained design — minimal upkeep once deployed"
-    ],
-    "tags": [
-      "Python (Flask)",
-      "Ollama",
-      "Stable Diffusion",
-      "Nginx",
-      "Systemd",
-      "Cron"
-    ],
-    "impact": "",
-    "links": {
-      "repo": "https://github.com/tcdrozd/capybara-party",
-      "demo": "https://capybaraparty.com",
-      "loom": ""
-    }
+    "summary": "Capybara art and wisdom, made by local models.",
+    "links": [
+      { "label": "Visit", "url": "https://capybaraparty.com" },
+      { "label": "Code", "url": "https://github.com/TcDrozd/capybara-party" }
+    ]
   },
   {
+    "id": "sunflower",
+    "placement": "small",
     "title": "Sunflower Log",
-    "description": "A photo-journal web app to track and share the growth of a sunflower over the summer. Combines a clean Flask interface with structured logging, EXIF photo metadata extraction, and production-grade deployment behind Nginx.",
-    "notes": [
-      "Flask backend with file upload, EXIF metadata parsing, and thumbnail generation",
-      "Responsive UI with gallery-style layout for browsing photo entries",
-      "Confirmation modal on upload to prevent accidental duplicates",
-      "Deployed behind Nginx reverse proxy with custom domain and SSL",
-      "Gunicorn WSGI server managed via systemd for reliability",
-      "Organized project structure with Docker-ready configuration for future portability",
-      "CI/CD hooks for smooth updates via Git"
-    ],
-    "tags": [
-      "Python (Flask)",
-      "Gunicorn",
-      "Nginx",
-      "Systemd",
-      "ExifRead",
-      "SQLite/Postgres (configurable)"
-    ],
-    "impact": "",
-    "links": {
-      "repo": "https://github.com/tcdrozd/sunflower",
-      "demo": "https://sunflower.capybaraparty.com",
-      "loom": ""
-    }
+    "summary": "One sunflower, photographed all summer.",
+    "links": [
+      { "label": "Visit", "url": "https://sunflower.capybaraparty.com" },
+      { "label": "Code", "url": "https://github.com/TcDrozd/sunflower" }
+    ]
+  },
+  {
+    "id": "wiki-tools",
+    "placement": "small",
+    "title": "Wiki tools",
+    "summary": "Lets a chat window write and update my wiki pages.",
+    "links": [
+      { "label": "API", "url": "https://github.com/TcDrozd/wikimgr" },
+      { "label": "MCP server", "url": "https://github.com/TcDrozd/wikijs-mcp-server" }
+    ]
+  },
+  {
+    "id": "shortcuts",
+    "placement": "small",
+    "title": "iPhone Shortcuts",
+    "summary": "Turns a messy note into a short plan, on the phone.",
+    "links": []
   }
 ]

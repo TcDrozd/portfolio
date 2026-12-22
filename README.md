@@ -2,7 +2,7 @@
 
 ```bash
 # Clone the repo
-git clone https://github.com/yourname/portfolio.git
+git clone https://github.com/TcDrozd/portfolio.git
 cd portfolio
 
 # Local dev (simple HTTP server)
@@ -10,31 +10,34 @@ make serve
 # → visit http://localhost:8080
 ```
 
-## Customize
+## Files
 
-1. Edit `data/projects.json` to add/update projects.
-2. Update links and contact info in `index.html`.
-3. Add `public/resume.pdf` (optional).
-4. Tweak styling in `styles.css`.
+- `index.html`: the opening scene, homelab section and contact details.
+- `data/projects.json`: the text of every project.
+- `app.js`: draws the projects and runs the small demos.
+- `styles.css`: colors, type and layout.
+- `public/`: font, icon and resume.
 
-## Projects JSON Shape (canonical)
+## Update a project
 
-Each project must conform to this schema (empty strings are OK):
+Edit `data/projects.json` and reload. Projects appear in file order.
 
-```json
-{
-  "title": "",
-  "description": "",
-  "highlights": [],
-  "tech": [],
-  "impact": "",
-  "links": {
-    "repo": "",
-    "demo": "",
-    "loom": ""
-  }
-}
-```
+| Field | What it does |
+|---|---|
+| `id` | The section's address, such as `/#frame` |
+| `placement` | `featured` gets a full story and a place in "If you only have a minute". `small` gets one line near the end. |
+| `title`, `summary` | The one-minute version |
+| `question`, `story`, `more` | The full story (featured only; `more` is optional) |
+| `findings` | Optional results shown side by side, each with a `status`, `title`, `text` and `link` |
+| `ask` | The "Ask me" link: its `text`, and the `subject` of the email it opens |
+| `tags`, `links` | Tools used, and a list of `{ "label", "url" }` |
+| `visual` | Optional. The drawing beside the story: `clock`, `gateways`, `gates` or `dreams`. To add one, add a function to `VISUALS` in `app.js`. |
+| `layout` | `split` puts the visual beside the text, `stack` puts it below |
+| `tone` | Background: `peach`, `deep`, `white` or `night` |
+
+## Update the resume
+
+Replace `public/resume.pdf`, keeping the same name. The two Resume links in `index.html` point to it.
 
 ## Deployment
 
@@ -53,3 +56,5 @@ Important: ensure `data/projects.json` is served as a static file (no SPA rewrit
 License
 
 MIT — Use, modify, and deploy freely.
+
+The Schibsted Grotesk font is under the SIL Open Font License (`public/fonts/OFL.txt`).
