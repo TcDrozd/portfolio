@@ -35,9 +35,9 @@ Edit `data/projects.json` and reload. Projects appear in file order.
 | `layout` | `split` puts the visual beside the text, `stack` puts it below |
 | `tone` | Background: `peach`, `deep`, `white` or `night` |
 
-## Add a resume
+## Update the resume
 
-Save it as `public/resume.pdf`, then delete `hidden` from the two links marked `data-resume` in `index.html`.
+Replace `public/resume.pdf`, keeping the same name. The two Resume links in `index.html` point to it.
 
 ## Deployment
 
