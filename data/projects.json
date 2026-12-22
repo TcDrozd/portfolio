@@ -85,6 +85,13 @@
     "tone": "peach"
   },
   {
+    "id": "sunflower-patch",
+    "placement": "small",
+    "title": "The Sunflower Patch",
+    "summary": "It began as a diary of one sunflower. Now neighbors can post theirs too, and anyone can look around without an account.",
+    "links": [{ "label": "askmeaboutmysunflower.com", "url": "https://askmeaboutmysunflower.com" }]
+  },
+  {
     "id": "capybara-party",
     "placement": "small",
     "title": "Capybara Party",
@@ -92,16 +99,6 @@
     "links": [
       { "label": "Visit", "url": "https://capybaraparty.com" },
       { "label": "Code", "url": "https://github.com/TcDrozd/capybara-party" }
-    ]
-  },
-  {
-    "id": "sunflower",
-    "placement": "small",
-    "title": "Sunflower Log",
-    "summary": "One sunflower, photographed all summer.",
-    "links": [
-      { "label": "Visit", "url": "https://sunflower.capybaraparty.com" },
-      { "label": "Code", "url": "https://github.com/TcDrozd/sunflower" }
     ]
   },
   {
