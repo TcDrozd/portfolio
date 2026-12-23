@@ -104,11 +104,10 @@
   {
     "id": "wiki-tools",
     "placement": "small",
-    "title": "Wiki tools",
-    "summary": "Lets a chat window write and update my wiki pages.",
+    "title": "Wiki manager",
+    "summary": "A middleman between my AI agents and my wiki, with instructions written for them to read. It keeps page addresses tidy and never makes the same page twice.",
     "links": [
-      { "label": "API", "url": "https://github.com/TcDrozd/wikimgr" },
-      { "label": "MCP server", "url": "https://github.com/TcDrozd/wikijs-mcp-server" }
+      { "label": "Code", "url": "https://github.com/TcDrozd/wikimgr" }
     ]
   },
   {
