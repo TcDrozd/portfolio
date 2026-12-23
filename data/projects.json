@@ -107,8 +107,7 @@
     "title": "Wiki tools",
     "summary": "Lets a chat window write and update my wiki pages.",
     "links": [
-      { "label": "API", "url": "https://github.com/TcDrozd/wikimgr" },
-      { "label": "MCP server", "url": "https://github.com/TcDrozd/wikijs-mcp-server" }
+      { "label": "Code", "url": "https://github.com/TcDrozd/wikimgr" }
     ]
   },
   {
