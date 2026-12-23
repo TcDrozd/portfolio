@@ -97,7 +97,7 @@
     "title": "Capybara Party",
     "summary": "Capybara art and wisdom, made by local models.",
     "links": [
-      { "label": "Visit", "url": "https://capybaraparty.com" },
+      { "label": "capybaraparty.com", "url": "https://capybaraparty.com" },
       { "label": "Code", "url": "https://github.com/TcDrozd/capybara-party" }
     ]
   },
