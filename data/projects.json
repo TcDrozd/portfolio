@@ -104,8 +104,8 @@
   {
     "id": "wiki-tools",
     "placement": "small",
-    "title": "Wiki tools",
-    "summary": "Lets a chat window write and update my wiki pages.",
+    "title": "Wiki manager",
+    "summary": "A middleman between my scripts and my wiki. It keeps page addresses tidy and never makes the same page twice.",
     "links": [
       { "label": "Code", "url": "https://github.com/TcDrozd/wikimgr" }
     ]
