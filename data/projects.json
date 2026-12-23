@@ -105,7 +105,7 @@
     "id": "wiki-tools",
     "placement": "small",
     "title": "Wiki manager",
-    "summary": "A middleman between my scripts and my wiki. It keeps page addresses tidy and never makes the same page twice.",
+    "summary": "A middleman between my AI agents and my wiki, with instructions written for them to read. It keeps page addresses tidy and never makes the same page twice.",
     "links": [
       { "label": "Code", "url": "https://github.com/TcDrozd/wikimgr" }
     ]
